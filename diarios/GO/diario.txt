@@ -1,0 +1,1 @@
+{"seq":1,"data":"2026-12-22","resultado":"publicada","lidos":246382,"motivos":[],"segundos":114,"execucao":"https://github.com/nossocar/dados-centro-oeste/actions/runs/51175831703","publicacao":1,"manifesto":"20d8b4dc5cc903c2be67afa6d26d5992c756a564ee697bcea6c0968c6c846466","anterior":"0000000000000000000000000000000000000000000000000000000000000000"}
